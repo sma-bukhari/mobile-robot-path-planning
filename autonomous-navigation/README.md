@@ -68,7 +68,7 @@ In `my_controller.py`, you can toggle the system behavior inside the `if __name_
 ## Project Report
 For a detailed technical analysis, mathematical derivations, and drift comparisons, please refer to the full **[Project Report](autonomous_navigation_report.pdf)** included in this repository.
 
-## Academic Integrity Warning
+## Academic Integrity 
 * **Current Students:** Please do not view, fork, or copy this code. Doing so may violate university academic integrity policies.
 * **Purpose:** This code is published for archiving and portfolio purposes only.
 
