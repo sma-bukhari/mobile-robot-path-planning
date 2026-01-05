@@ -45,7 +45,7 @@ MyBug introduces a novel `find_clear_direction_along_mline` method in the percep
 | `My Custom Bug.ipynb` | **Custom Algorithm** featuring the "Biased-Scan" innovation. |
 | `data/` | Contains obstacle vertex files for Test Cases 1-8. |
 
-## 📊 Visual Demos
+## 📊 Demos
 
 ### Bug 2 vs. MyBug
 
@@ -56,7 +56,7 @@ MyBug introduces a novel `find_clear_direction_along_mline` method in the percep
 
 ### Tangent Bug
 
-*Demonstrating the range-sensor based "Shortcut" behavior:*
+*Demonstrating the range-sensor based "Shortcut" behavior*
 
 ## 🛠️ dependencies
 
